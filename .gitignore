@@ -1,0 +1,21 @@
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Dependencies and generated files
+/vendor/
+/node_modules/
+/runtime/
+/web/assets/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
